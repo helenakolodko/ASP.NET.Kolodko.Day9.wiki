@@ -1,0 +1,1 @@
+![](https://github.com/helenakolodko/ASP.NET.Kolodko.Day9/blob/master/images/Point-EEClass.PNG)
