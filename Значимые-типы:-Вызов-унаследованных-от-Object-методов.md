@@ -56,7 +56,7 @@ IL_0062:  pop
  mov         ecx,dword ptr [ebp-0D0h]     ;упакованная p1
  mov         edx,dword ptr [ebp-0D4h]     ;упакованная p3
  mov         eax,dword ptr [ecx]  
- mov         eax,dword ptr [eax+28h]      ;указатель на таблицу методов
+ mov         eax,dword ptr [eax+28h]      ;указатель на список методов
  call        dword ptr [eax+4]            ;Equals
  mov         dword ptr [ebp-84h],eax      ;результат
 ```
@@ -75,7 +75,7 @@ IL_00b7:  pop
 ```assembly
  mov         ecx,dword ptr [ebp-58h]  ;boxed
  mov         eax,dword ptr [ecx]  
- mov         eax,dword ptr [eax+28h]  ;указатель на таблицу методов
+ mov         eax,dword ptr [eax+28h]  ;указатель на список методов
  call        dword ptr [eax]          ;ToString
  mov         dword ptr [ebp-94h],eax  ;результат
 ```
@@ -110,7 +110,7 @@ IL_00c4:  pop
  mov         ecx,dword ptr [ebp-0E8h]        ;boxed
  mov         edx,dword ptr [ebp-0ECh]        ;упакованная p3
  mov         eax,dword ptr [ecx]  
- mov         eax,dword ptr [eax+28h]         ;указатель на таблицу методов
+ mov         eax,dword ptr [eax+28h]         ;указатель на список методов
  call        dword ptr [eax+4]               ;Equals
  mov         dword ptr [ebp-98h],eax         ;результат
 ```
